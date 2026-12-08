@@ -1,0 +1,7 @@
+# Weekday routine instruction
+
+Ask the dedicated Bot to create a routine with this instruction. Default schedule: weekdays at 8:00 a.m. in the account profile's IANA time zone; confirm Grok Bot saved the intended schedule before enabling it.
+
+> Every weekday at 8:00 AM [TIME ZONE], run the `Meta Daily Review` skill for [ACCOUNT NAME AND ID] using only current data. Use the attached/private account profile and the most recent Meta results plus CRM CSV available in the approved workspace. If live Meta MCP is not confirmed read-only, use CSVs only. Do not use stale or cached results as current. Include the latest data date, reporting window, currency, time zone, and CRM match coverage. If a source is missing or stale, report that and ask for an updated export instead of guessing. You may search public X only if the review needs a creative angle; link every post used. Produce one brief with no more than three recommendations. Never create, launch, pause, or edit campaigns, change budgets or audiences, upload lead data, or send events. Stop at written recommendations for a human reviewer. Keep this routine to one account and one report; do not retry a failed source repeatedly.
+
+Before enabling, verify the Bot owner, schedule/time zone, account, input location, approval boundary, and missing-data behavior. Run the routine once on `demo/` files. Pause it if any write action is proposed as automatic execution.
